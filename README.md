@@ -74,11 +74,11 @@ if __name__ == '__main__':
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NixOS in Plain English: Flakes, Generations and nix build](https://damianflynn.com/posts/nixos-primer-for-azure-engineers/?utm_source=rss&utm_medium=feed)
 - [Search That Runs in Your Browser and Still Tells Me What You Could Not Find](https://damianflynn.com/posts/search-that-learns-without-watching/?utm_source=rss&utm_medium=feed)
 - [Agent landing zone, November 2026: v6.0.0 to v7.5.23](https://damianflynn.com/posts/ai-lz-2026-11/?utm_source=rss&utm_medium=feed)
 - [How I Got Comments Back on My Blog Without Running a Comment System](https://damianflynn.com/posts/comments-without-a-comment-system/?utm_source=rss&utm_medium=feed)
 - [From Markdown to Notion to Obsidian: How I Built the Blog I Wanted](https://damianflynn.com/posts/markdown-notion-obsidian-building-this-blog/?utm_source=rss&utm_medium=feed)
-- [bicep-deploy vs bicep-action: A Tool or a Workflow?](https://damianflynn.com/posts/bicep-deploy-vs-bicep-action-a-tool-or-a-workflow/?utm_source=rss&utm_medium=feed)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://damianflynn.com)
