@@ -74,11 +74,11 @@ if __name__ == '__main__':
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Two-Way Control of an Old Epson Projector with ESPHome and a MAX3232](https://damianflynn.com/posts/esphome-rs232-control-for-an-epson-projector/?utm_source=rss&utm_medium=feed)
 - [Build NixOS Images for Azure Separately from Your VMs](https://damianflynn.com/posts/building-azure-images-separately-from-hosts/?utm_source=rss&utm_medium=feed)
 - [Bicep, November 2026: v0.48.1 to v0.49.2](https://damianflynn.com/posts/bicep-2026-11/?utm_source=rss&utm_medium=feed)
 - [Analytics You Can Explain to Your Readers in One Sentence](https://damianflynn.com/posts/analytics-you-can-explain-to-your-readers/?utm_source=rss&utm_medium=feed)
 - [AVM Bicep, November 2026: two waves and 10 breaking modules](https://damianflynn.com/posts/avm-bicep-2026-11/?utm_source=rss&utm_medium=feed)
-- [NixOS in Plain English: Flakes, Generations and nix build](https://damianflynn.com/posts/nixos-primer-for-azure-engineers/?utm_source=rss&utm_medium=feed)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://damianflynn.com)
