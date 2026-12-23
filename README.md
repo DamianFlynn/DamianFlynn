@@ -74,11 +74,11 @@ if __name__ == '__main__':
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [I Outgrew GitHub Pages in a Weekend: What Cloudflare Pages Gave Me and What It Cost](https://damianflynn.com/posts/github-pages-versus-cloudflare-pages/?utm_source=rss&utm_medium=feed)
 - [Azure landing zones, November 2026: accelerator v2.4.0 to v2.5.0](https://damianflynn.com/posts/enterprise-lz-2026-11/?utm_source=rss&utm_medium=feed)
 - [AVM and the AI landing zones: same direction, uneven pace on Foundry](https://damianflynn.com/posts/avm-and-the-ai-landing-zones-on-foundry/?utm_source=rss&utm_medium=feed)
 - [Two-Way Control of an Old Epson Projector with ESPHome and a MAX3232](https://damianflynn.com/posts/esphome-rs232-control-for-an-epson-projector/?utm_source=rss&utm_medium=feed)
 - [Build NixOS Images for Azure Separately from Your VMs](https://damianflynn.com/posts/building-azure-images-separately-from-hosts/?utm_source=rss&utm_medium=feed)
-- [Bicep, November 2026: v0.48.1 to v0.49.2](https://damianflynn.com/posts/bicep-2026-11/?utm_source=rss&utm_medium=feed)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://damianflynn.com)
